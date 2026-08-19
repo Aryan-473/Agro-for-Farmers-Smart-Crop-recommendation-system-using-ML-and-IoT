@@ -137,7 +137,7 @@ weather insights.
 
 ## 👨‍💻 Contributors
 
--   **Milind Chavan** -- Project Lead\
+-   **Aryan Bane** -- Project Lead\
 -   Team Members -- ML Model, IoT, Frontend & Backend
 
 ------------------------------------------------------------------------
