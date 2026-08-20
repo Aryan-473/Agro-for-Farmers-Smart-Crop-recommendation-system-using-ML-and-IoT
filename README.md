@@ -137,8 +137,7 @@ weather insights.
 
 ## 👨‍💻 Contributors
 
--   **Aryan Bane** -- Project Lead\
--   Team Members -- ML Model, IoT, Frontend & Backend
+-   **Aryan Bane** 
 
 ------------------------------------------------------------------------
 
